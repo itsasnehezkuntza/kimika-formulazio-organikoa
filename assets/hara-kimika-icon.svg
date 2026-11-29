@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect x="0" y="0" width="48" height="48" rx="14" fill="#FFFFFF"/>
+  <g transform="translate(6.5, 6.5) scale(0.875)">
+    <circle cx="11" cy="28" r="9" fill="#E5505F"/>
+    <circle cx="27" cy="18" r="6.5" fill="#2A8C88"/>
+    <circle cx="17" cy="7" r="4.5" fill="#6A3FD8"/>
+  </g>
+</svg>
